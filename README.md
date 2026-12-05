@@ -12,3 +12,25 @@ Monitoring Resource System: aplikasi monitoring real-time CPU, RAM, disk, dan pr
 
 ## Tujuan
 Memahami manajemen proses Linux, sinyal, dan resource monitoring.
+
+## Structure Repository
+Projek_So/
+│
+├── docs/
+│   └── Proposal_Kelompok1.pdf
+│
+├── monitor/
+│   ├── collector.py
+│   ├── graph.py
+│   ├── logger.py
+│   ├── process.py
+│   └── ui.py
+│
+├── tets/
+│   └── test
+│
+├── main.py
+│
+├── README.md
+│
+└── requirements.txt
