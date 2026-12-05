@@ -14,6 +14,8 @@ Monitoring Resource System: aplikasi monitoring real-time CPU, RAM, disk, dan pr
 Memahami manajemen proses Linux, sinyal, dan resource monitoring.
 
 ## Structure Repository
+
+```text
 Projek_So/
 │
 ├── docs/
@@ -34,3 +36,4 @@ Projek_So/
 ├── README.md
 │
 └── requirements.txt
+```
